@@ -1,0 +1,151 @@
+/* 全体 */
+body {
+    background-image: url(images/background-image.jpg);
+}
+
+/* コンテンツ（PCの場合は横並び） */
+.container {
+    display: flex;
+    width: 100%;
+}
+
+/* ヘッダー */
+header {
+    display: flex;
+    border-bottom: 1px dashed black;
+    margin: 0px;
+    padding: 10px;
+    width: 100%;
+}
+
+/* leftコンテンツ */
+.left-content {
+    width: 50%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px dashed black;
+    padding-bottom: 25px;
+    padding-left: 20px;
+    padding-right:20px;
+}
+
+.left-side {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* プロフィールテキスト */
+.profile-text {
+    font-family: cursive;
+    font-size: 35px;
+}
+
+/* 画像コンテンツ */
+.profile-image-content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    padding-right: 20px;
+}
+
+/* プロフィール画像本体 */
+.profile-image {
+    border-radius: 5%;
+    box-shadow: 0px 0px 5px black;
+    width: 100%;
+    max-width: 570px;
+    height: auto;
+    border-style: dotted;
+}
+
+/* rightコンテンツ */
+.right-content {
+    padding-left: 15px;
+}
+
+/* rightコンテンツのタイトル */
+.right-profile-title {
+    margin-bottom: 0px;
+}
+
+/* rightコンテンツのプロフィールタイトル */
+.profile-title {
+    font-weight: 200;
+    font-size:xx-large;
+    margin-bottom: 0px;
+}
+
+/* 名前 */
+.profile-name {
+    font-size:x-large;
+}
+
+/* パラグラフ */
+p {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* リンク */
+a {
+    text-decoration: none;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0) 50%, rgb(13, 13, 13) 50%);
+    background-position: 0 0;
+    background-size: 200% auto;
+    transition: .3s;
+}
+
+/* カーソル当てた時の挙動 */
+a:hover {
+    padding: 0px 5px 0px 5px;
+    background-position: -100% 0;
+    color: #fff;
+}
+
+/* フッター */
+footer {
+    border-top: 1px dashed black;
+    margin-top: 0px;
+    padding-top:20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+/* フッターテキスト */
+.footer-text {
+    padding-top: 20px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+/* @mediaを使ったレスポンシブ */
+@media screen and (max-width: 768px) {
+    /* スマホの場合は縦並び */
+    .container {
+        flex-direction: column;
+    }
+    /* 縦の区切り線も横線に変更し、横幅も100% */
+    .left-content {
+        border-right: none;
+        border-bottom: 1px dashed black;
+        width: 100%;
+    }
+    /* 右側の本文も100%に変更 */
+    .right-content {
+        width: 100%;
+    }
+    /* 本文余白 */
+    .profile-description {
+        padding-left: 2px;
+    }
+    /* プロフィール画像 */
+    .profile-image {
+        border-radius: 50%;
+    }
+}
